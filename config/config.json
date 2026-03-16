@@ -1,0 +1,106 @@
+{
+     "apis": {
+        "url": "http://fv1.fleetvisual.com:9800",
+        "prefix": "BB_DUMMY"
+    },
+    "debug": 1,
+    "interval": 1,
+    "mbwip": "127.0.0.1",
+    "mbwid": 1,
+    "mbwport": 502,
+    "mbrip": "127.0.0.1",
+    "mbrid": 1,
+    "mbrport": 502,
+    "timeout": 1,
+    "zeroaddr": true,
+    "writeAddr": [
+        {
+            "name": "HeartBeat",
+            "mbaddr": "900",
+            "Val" : 0,
+            "enable": true
+        }
+    ],
+    "readAddr": [
+        {
+            "name": "GEN1-FLOW-INLET-COM-FAIL",
+            "mbaddr": "901",
+            "enable": true
+        },
+        {
+            "name": "GEN1-FLOW-OUTLET-COM-FAIL",
+            "mbaddr": "902",
+            "enable": true
+        },
+        {
+            "name": "GEN1-ECM-COM-FAIL",
+            "mbaddr": "903",
+            "enable": true
+        },
+        {
+            "name": "GEN1-ENGINE-LOAD-COM-FAIL",
+            "mbaddr": "904",
+            "enable": true
+        },
+        {
+            "name": "GEN2-FLOW-INLET-COM-FAIL",
+            "mbaddr": "901",
+            "enable": true
+        },
+        {
+            "name": "GEN2-FLOW-OUTLET-COM-FAIL",
+            "mbaddr": "902",
+            "enable": true
+        },
+        {
+            "name": "GEN2-ECM-COM-FAIL",
+            "mbaddr": "903",
+            "enable": true
+        },
+        {
+            "name": "GEN2-ENGINE-LOAD-COM-FAIL",
+            "mbaddr": "904",
+            "enable": true
+        },
+        {
+            "name": "GEN3-FLOW-INLET-COM-FAIL",
+            "mbaddr": "901",
+            "enable": true
+        },
+        {
+            "name": "GEN3-FLOW-OUTLET-COM-FAIL",
+            "mbaddr": "902",
+            "enable": true
+        },
+        {
+            "name": "GEN3-ECM-COM-FAIL",
+            "mbaddr": "903",
+            "enable": true
+        },
+        {
+            "name": "GEN3-ENGINE-LOAD-COM-FAIL",
+            "mbaddr": "904",
+            "enable": true
+        },
+        {
+            "name": "GEN4-FLOW-INLET-COM-FAIL",
+            "mbaddr": "901",
+            "enable": true
+        },
+        {
+            "name": "GEN4-FLOW-OUTLET-COM-FAIL",
+            "mbaddr": "902",
+            "enable": true
+        },
+        {
+            "name": "GEN4-ECM-COM-FAIL",
+            "mbaddr": "903",
+            "enable": true
+        },
+        {
+            "name": "GEN4-ENGINE-LOAD-COM-FAIL",
+            "mbaddr": "904",
+            "enable": true
+        }
+    ]
+}
