@@ -17,7 +17,7 @@
         {
             "name": "HeartBeat",
             "mbaddr": "900",
-            "Val" : 0,
+            "Val" : 1,
             "enable": true
         }
     ],

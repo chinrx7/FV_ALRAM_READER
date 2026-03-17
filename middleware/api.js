@@ -49,6 +49,7 @@ module.exports.updateValue = async (Lists) => {
     const realtimeReqs = tranformRequest(Lists);
     const hisReqs = tranHisRequest(Lists);
 
+
     await api.post('/updaterealtime', realtimeReqs)
         .then(res => {
             log.loginfo(res.data);
@@ -71,7 +72,7 @@ tranformRequest = (data) => {
     const tranform = [];
     const tmp = format(new Date(), "yyyy-MM-dd'T'HH:mm:ss");
     data.forEach((d) => {
-        const name = `${config.apis.prefix}-${d.name}-ALIVE`
+        const name = `${config.apis.prefix}-${d.Name}`
         tranform.push({ Name: name, Value: d.value, Unit: "-", TimeStamp: tmp })
     });
 
@@ -82,7 +83,7 @@ tranHisRequest = (data) => {
     const tranform = [];
     const tmp = format(new Date(), "yyyy-MM-dd'T'HH:mm:ss");
     data.forEach((d) => {
-        const name = `${config.apis.prefix}-${d.name}-ALIVE`
+        const name = `${config.apis.prefix}-${d.Name}`
         tranform.push({
             Name: name,
             Records:[

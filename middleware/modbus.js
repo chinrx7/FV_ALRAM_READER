@@ -83,8 +83,8 @@ module.exports.readModbus = async () => {
                     socket.end();
                     resolve();
                 }
-                console.log(readVals)
-                //socket.end();
+                //console.log(readVals)
+                api.updateValue(readVals);
             })
         }
     });

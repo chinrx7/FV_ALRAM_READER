@@ -5,7 +5,7 @@ const mb = require('./middleware/modbus');
 
 log.debuglog(`app start at: ${new Date().toLocaleDateString()} ${new Date().toLocaleTimeString()}`);
 
-schedule.scheduleJob('*/5 * * * * *', () => {
+schedule.scheduleJob('*/30 * * * * *', () => {
     //log.loginfo('app write heart beat!')
     mb.writeModbus();
 })
